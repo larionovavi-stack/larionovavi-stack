@@ -20,6 +20,12 @@ I build intelligent systems for industrial automation and network infrastructure
 
 ---
 
+### Blog
+
+- [While My Friends Were Playing Games, I Was Pressing BREAK](https://dev.to/__b4cc59/while-my-friends-were-playing-games-i-was-pressing-break-521a) — From ZX Spectrum assembly to building AI. My origin story.
+
+---
+
 ### Genesis 2 — Key Numbers
 
 ```
