@@ -14,11 +14,17 @@ I build intelligent systems for industrial automation and network infrastructure
 
 | Project | Description | Links |
 |:--------|:------------|:------|
-| **Genesis 2** | Patented Cascade MoE Neural Network. 10,800 experts, 100% accuracy, 18ms inference. No GPU required. | [GitHub](https://github.com/larionovavi-stack/genesis2-cascade-moe) ・ [Buy](https://avlarion.gumroad.com) |
+| **Genesis 2** | Patented Cascade MoE Neural Network. 10,800 experts, 100% accuracy, 18ms inference. No GPU required. | [GitHub](https://github.com/larionovavi-stack/genesis2-cascade-moe) ・ [Buy](https://avlarion.gumroad.com) ・ [Live Demo](https://667f0be8bf592bf83e.gradio.live) |
 | **atwSCADA** | Free SCADA system in a single HTML file. IEC 61850, OPC UA, Modbus TCP. | [GitHub](https://github.com/larionovavi-stack/awtscada) ・ [Demo](https://scada.atwai.ru) |
 | **Network Automation with AI** | Practical guide: 132 pages, 29 chapters, 14 real mistakes. | [GitHub](https://github.com/larionovavi-stack/network-automation-ai-guide) ・ [Buy $29](https://avlarion.gumroad.com/l/pgjxsk) |
 
 ---
+
+### Live Demo
+
+> **[Try Genesis 2 Live Demo](https://667f0be8bf592bf83e.gradio.live)** — hosted on [Kaggle](https://www.kaggle.com/datasets/alexanderlar/genesis2-cascade-moe-model)
+>
+> If the demo link is unavailable, send a request to **avlarionov@hotmail.com** and I will restart it for you.
 
 ### Blog
 
